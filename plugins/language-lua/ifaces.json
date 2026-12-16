@@ -1,0 +1,36 @@
+{
+  "hash": "547834ef669cab91a64e7c5f4e3ec3e024c65ef015dca72ffb1d344b242e1b14",
+  "ifaces": {
+    "@penguinharness/language-lua#LuaLanguage": {
+      "name": "LuaLanguage",
+      "methods": {},
+      "slots": {}
+    }
+  },
+  "types": {},
+  "modules": {
+    "LuaLanguage": {
+      "name": "LuaLanguage",
+      "kind": "component",
+      "requires": {},
+      "provides": {
+        "LuaLanguage": "@penguinharness/language-lua#LuaLanguage"
+      },
+      "contributes": {
+        "LanguagesModule.grammars": [
+          {
+            "id": "language.lua",
+            "language": "lua",
+            "displayName": "Lua",
+            "extensions": ["lua"]
+          }
+        ]
+      },
+      "children": []
+    }
+  },
+  "plugin": {
+    "modules": ["LuaLanguage"],
+    "replaces": []
+  }
+}

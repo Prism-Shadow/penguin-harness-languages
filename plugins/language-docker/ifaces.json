@@ -1,0 +1,37 @@
+{
+  "hash": "c2cfea06d24bf720d3a4ae5cd91bdc28f440de04bb7a2ffd4c6cee3a195791ce",
+  "ifaces": {
+    "@penguinharness/language-docker#DockerLanguage": {
+      "name": "DockerLanguage",
+      "methods": {},
+      "slots": {}
+    }
+  },
+  "types": {},
+  "modules": {
+    "DockerLanguage": {
+      "name": "DockerLanguage",
+      "kind": "component",
+      "requires": {},
+      "provides": {
+        "DockerLanguage": "@penguinharness/language-docker#DockerLanguage"
+      },
+      "contributes": {
+        "LanguagesModule.grammars": [
+          {
+            "id": "language.docker",
+            "language": "docker",
+            "displayName": "Dockerfile",
+            "aliases": ["dockerfile"],
+            "extensions": ["dockerfile"]
+          }
+        ]
+      },
+      "children": []
+    }
+  },
+  "plugin": {
+    "modules": ["DockerLanguage"],
+    "replaces": []
+  }
+}

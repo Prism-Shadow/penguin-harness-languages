@@ -1,0 +1,37 @@
+{
+  "hash": "38ee1d055de38de21df6de4366f56c3b3de3c0c91ccee0e1da0cc004dd32caaa",
+  "ifaces": {
+    "@penguinharness/language-make#MakeLanguage": {
+      "name": "MakeLanguage",
+      "methods": {},
+      "slots": {}
+    }
+  },
+  "types": {},
+  "modules": {
+    "MakeLanguage": {
+      "name": "MakeLanguage",
+      "kind": "component",
+      "requires": {},
+      "provides": {
+        "MakeLanguage": "@penguinharness/language-make#MakeLanguage"
+      },
+      "contributes": {
+        "LanguagesModule.grammars": [
+          {
+            "id": "language.make",
+            "language": "make",
+            "displayName": "Makefile",
+            "aliases": ["makefile"],
+            "extensions": ["mk", "mak", "makefile", "gnumakefile"]
+          }
+        ]
+      },
+      "children": []
+    }
+  },
+  "plugin": {
+    "modules": ["MakeLanguage"],
+    "replaces": []
+  }
+}

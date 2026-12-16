@@ -1,0 +1,36 @@
+{
+  "hash": "9f096d8ace271ab673f06fb8e7fce420966ee6c084e97353a8e49d3e504821f3",
+  "ifaces": {
+    "@penguinharness/language-vue#VueLanguage": {
+      "name": "VueLanguage",
+      "methods": {},
+      "slots": {}
+    }
+  },
+  "types": {},
+  "modules": {
+    "VueLanguage": {
+      "name": "VueLanguage",
+      "kind": "component",
+      "requires": {},
+      "provides": {
+        "VueLanguage": "@penguinharness/language-vue#VueLanguage"
+      },
+      "contributes": {
+        "LanguagesModule.grammars": [
+          {
+            "id": "language.vue",
+            "language": "vue",
+            "displayName": "Vue",
+            "extensions": ["vue"]
+          }
+        ]
+      },
+      "children": []
+    }
+  },
+  "plugin": {
+    "modules": ["VueLanguage"],
+    "replaces": []
+  }
+}

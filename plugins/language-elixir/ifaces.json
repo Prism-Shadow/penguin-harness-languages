@@ -1,0 +1,36 @@
+{
+  "hash": "752fd6ae1ea8f7be96a5bc2e15eb689b016454ee8f252a1c0b0be92c817a229f",
+  "ifaces": {
+    "@penguinharness/language-elixir#ElixirLanguage": {
+      "name": "ElixirLanguage",
+      "methods": {},
+      "slots": {}
+    }
+  },
+  "types": {},
+  "modules": {
+    "ElixirLanguage": {
+      "name": "ElixirLanguage",
+      "kind": "component",
+      "requires": {},
+      "provides": {
+        "ElixirLanguage": "@penguinharness/language-elixir#ElixirLanguage"
+      },
+      "contributes": {
+        "LanguagesModule.grammars": [
+          {
+            "id": "language.elixir",
+            "language": "elixir",
+            "displayName": "Elixir",
+            "extensions": ["ex", "exs"]
+          }
+        ]
+      },
+      "children": []
+    }
+  },
+  "plugin": {
+    "modules": ["ElixirLanguage"],
+    "replaces": []
+  }
+}

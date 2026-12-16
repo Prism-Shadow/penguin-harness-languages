@@ -1,0 +1,36 @@
+{
+  "hash": "145110ebc9d4e50ee991c4ddb1b6bda74882f44b72d3e4b2f73faf8a2b546243",
+  "ifaces": {
+    "@penguinharness/language-perl#PerlLanguage": {
+      "name": "PerlLanguage",
+      "methods": {},
+      "slots": {}
+    }
+  },
+  "types": {},
+  "modules": {
+    "PerlLanguage": {
+      "name": "PerlLanguage",
+      "kind": "component",
+      "requires": {},
+      "provides": {
+        "PerlLanguage": "@penguinharness/language-perl#PerlLanguage"
+      },
+      "contributes": {
+        "LanguagesModule.grammars": [
+          {
+            "id": "language.perl",
+            "language": "perl",
+            "displayName": "Perl",
+            "extensions": ["pl", "pm", "t", "pod"]
+          }
+        ]
+      },
+      "children": []
+    }
+  },
+  "plugin": {
+    "modules": ["PerlLanguage"],
+    "replaces": []
+  }
+}

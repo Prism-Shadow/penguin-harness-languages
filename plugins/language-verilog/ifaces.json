@@ -1,0 +1,36 @@
+{
+  "hash": "9048682a0777f7b92044960638e1c355c8f38ee89cac492f3d0335a0f89bc5d5",
+  "ifaces": {
+    "@penguinharness/language-verilog#VerilogLanguage": {
+      "name": "VerilogLanguage",
+      "methods": {},
+      "slots": {}
+    }
+  },
+  "types": {},
+  "modules": {
+    "VerilogLanguage": {
+      "name": "VerilogLanguage",
+      "kind": "component",
+      "requires": {},
+      "provides": {
+        "VerilogLanguage": "@penguinharness/language-verilog#VerilogLanguage"
+      },
+      "contributes": {
+        "LanguagesModule.grammars": [
+          {
+            "id": "language.verilog",
+            "language": "verilog",
+            "displayName": "Verilog",
+            "extensions": ["v", "vh"]
+          }
+        ]
+      },
+      "children": []
+    }
+  },
+  "plugin": {
+    "modules": ["VerilogLanguage"],
+    "replaces": []
+  }
+}

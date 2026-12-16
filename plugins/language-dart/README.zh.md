@@ -4,7 +4,7 @@
 
 | 代码块标注 | 文件扩展名 |
 | ---------- | ---------- |
-| `dart` | `.dart` |
+| `dart`     | `.dart`    |
 
 从 PenguinHarness 服务端的**插件**页安装，或在项目的 `.project_config.toml` 里列出：
 

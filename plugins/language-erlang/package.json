@@ -1,0 +1,66 @@
+{
+  "name": "@penguinharness/language-erlang",
+  "version": "0.0.5",
+  "type": "module",
+  "description": "Erlang syntax highlighting for PenguinHarness.",
+  "license": "MIT",
+  "author": "Myriad-Dreamin",
+  "categories": [
+    "languages"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Prism-Shadow/penguin-harness-languages.git",
+    "directory": "plugins/language-erlang"
+  },
+  "homepage": "https://github.com/Prism-Shadow/penguin-harness-languages/tree/main/plugins/language-erlang",
+  "keywords": [
+    "penguin-harness-plugin",
+    "syntax-highlighting",
+    "erlang"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "LICENSE",
+    "README.md",
+    "README.zh.md",
+    "dist",
+    "icon.svg",
+    "ifaces.json"
+  ],
+  "scripts": {
+    "gen:ifaces": "node ${PENGUIN_HARNESS:-../../../penguin-harness}/scripts/gen-ifaces.mjs --project tsconfig.json --out ifaces.json",
+    "build": "tsup"
+  },
+  "peerDependencies": {
+    "@prismshadow/penguin-core": ">=0.2.14"
+  },
+  "devDependencies": {
+    "@prismshadow/penguin-core": ">=0.2.14",
+    "@shikijs/langs": "4.3.1",
+    "tsup": "^8.3.0"
+  },
+  "penguin": {
+    "title": "Erlang Language Support",
+    "title_zh": "Erlang 语言支持",
+    "description": "Erlang syntax highlighting for PenguinHarness.",
+    "description_zh": "为 PenguinHarness 提供 Erlang 语法高亮：一个 TextMate 语法，装上后对话里的 Erlang 代码块即着色。",
+    "short_description": "Erlang syntax highlighting for PenguinHarness.",
+    "short_description_zh": "为 PenguinHarness 提供 Erlang 语法高亮。",
+    "category": "software-development",
+    "icon": "icon.svg",
+    "preinstall": false,
+    "quick_start": {
+      "prompt": "In any conversation, send a fenced code block tagged `erlang` (aliases: erl). Erlang syntax highlighting loads on first use — no configuration is needed.",
+      "prompt_zh": "在任意对话里发送以 `erlang` 标注的代码块（别名：erl）。Erlang 语法高亮在首次使用时加载，无需任何配置。",
+      "skills": []
+    }
+  }
+}

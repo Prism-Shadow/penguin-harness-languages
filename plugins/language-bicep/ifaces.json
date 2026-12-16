@@ -1,0 +1,36 @@
+{
+  "hash": "a1d683c13fae1da97721457208bc1c9b4245a8ca69c1e2604531c5631065dfea",
+  "ifaces": {
+    "@penguinharness/language-bicep#BicepLanguage": {
+      "name": "BicepLanguage",
+      "methods": {},
+      "slots": {}
+    }
+  },
+  "types": {},
+  "modules": {
+    "BicepLanguage": {
+      "name": "BicepLanguage",
+      "kind": "component",
+      "requires": {},
+      "provides": {
+        "BicepLanguage": "@penguinharness/language-bicep#BicepLanguage"
+      },
+      "contributes": {
+        "LanguagesModule.grammars": [
+          {
+            "id": "language.bicep",
+            "language": "bicep",
+            "displayName": "Bicep",
+            "extensions": ["bicep", "bicepparam"]
+          }
+        ]
+      },
+      "children": []
+    }
+  },
+  "plugin": {
+    "modules": ["BicepLanguage"],
+    "replaces": []
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "hash": "0dee0f97c114a9715c925df16e265252698fab06f383e3d55e920e858739a381",
+  "ifaces": {
+    "@penguinharness/language-coffee#CoffeeScriptLanguage": {
+      "name": "CoffeeScriptLanguage",
+      "methods": {},
+      "slots": {}
+    }
+  },
+  "types": {},
+  "modules": {
+    "CoffeeScriptLanguage": {
+      "name": "CoffeeScriptLanguage",
+      "kind": "component",
+      "requires": {},
+      "provides": {
+        "CoffeeScriptLanguage": "@penguinharness/language-coffee#CoffeeScriptLanguage"
+      },
+      "contributes": {
+        "LanguagesModule.grammars": [
+          {
+            "id": "language.coffee",
+            "language": "coffee",
+            "displayName": "CoffeeScript",
+            "aliases": ["coffeescript"],
+            "extensions": ["coffee", "cson", "cakefile"]
+          }
+        ]
+      },
+      "children": []
+    }
+  },
+  "plugin": {
+    "modules": ["CoffeeScriptLanguage"],
+    "replaces": []
+  }
+}

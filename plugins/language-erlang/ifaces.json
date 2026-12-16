@@ -1,0 +1,37 @@
+{
+  "hash": "873ece2e6fd053dd953e332f5bd6509fb2347f8bff41a43cd9a674aaf795ab8c",
+  "ifaces": {
+    "@penguinharness/language-erlang#ErlangLanguage": {
+      "name": "ErlangLanguage",
+      "methods": {},
+      "slots": {}
+    }
+  },
+  "types": {},
+  "modules": {
+    "ErlangLanguage": {
+      "name": "ErlangLanguage",
+      "kind": "component",
+      "requires": {},
+      "provides": {
+        "ErlangLanguage": "@penguinharness/language-erlang#ErlangLanguage"
+      },
+      "contributes": {
+        "LanguagesModule.grammars": [
+          {
+            "id": "language.erlang",
+            "language": "erlang",
+            "displayName": "Erlang",
+            "aliases": ["erl"],
+            "extensions": ["erl", "hrl", "escript", "xrl", "yrl"]
+          }
+        ]
+      },
+      "children": []
+    }
+  },
+  "plugin": {
+    "modules": ["ErlangLanguage"],
+    "replaces": []
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "hash": "34d263b889892f75f0cc6a5ec45f405634668c5409ffd8e45de0f6ba9a755180",
+  "ifaces": {
+    "@penguinharness/language-groovy#GroovyLanguage": {
+      "name": "GroovyLanguage",
+      "methods": {},
+      "slots": {}
+    }
+  },
+  "types": {},
+  "modules": {
+    "GroovyLanguage": {
+      "name": "GroovyLanguage",
+      "kind": "component",
+      "requires": {},
+      "provides": {
+        "GroovyLanguage": "@penguinharness/language-groovy#GroovyLanguage"
+      },
+      "contributes": {
+        "LanguagesModule.grammars": [
+          {
+            "id": "language.groovy",
+            "language": "groovy",
+            "displayName": "Groovy",
+            "extensions": ["groovy", "gradle", "gvy", "gy", "gsh", "jenkinsfile"]
+          }
+        ]
+      },
+      "children": []
+    }
+  },
+  "plugin": {
+    "modules": ["GroovyLanguage"],
+    "replaces": []
+  }
+}

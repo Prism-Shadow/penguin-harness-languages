@@ -2,8 +2,8 @@
 
 为 [PenguinHarness](https://github.com/Prism-Shadow/penguin-harness) 提供Kotlin语法高亮。
 
-| 代码块标注 | 文件扩展名 |
-| ---------- | ---------- |
+| 代码块标注        | 文件扩展名    |
+| ----------------- | ------------- |
 | `kotlin、kt、kts` | `.kt`、`.kts` |
 
 从 PenguinHarness 服务端的**插件**页安装，或在项目的 `.project_config.toml` 里列出：

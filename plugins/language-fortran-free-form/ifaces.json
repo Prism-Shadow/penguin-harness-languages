@@ -1,0 +1,37 @@
+{
+  "hash": "21c69ba696f2aa5adf69d90bd9f8155a42dcf22dea58d9ac1dea1ea1cdd940e0",
+  "ifaces": {
+    "@penguinharness/language-fortran-free-form#FortranFreeFormLanguage": {
+      "name": "FortranFreeFormLanguage",
+      "methods": {},
+      "slots": {}
+    }
+  },
+  "types": {},
+  "modules": {
+    "FortranFreeFormLanguage": {
+      "name": "FortranFreeFormLanguage",
+      "kind": "component",
+      "requires": {},
+      "provides": {
+        "FortranFreeFormLanguage": "@penguinharness/language-fortran-free-form#FortranFreeFormLanguage"
+      },
+      "contributes": {
+        "LanguagesModule.grammars": [
+          {
+            "id": "language.fortran-free-form",
+            "language": "fortran-free-form",
+            "displayName": "Fortran",
+            "aliases": ["fortran", "f90", "f95", "f03", "f08", "f18"],
+            "extensions": ["f90", "f95", "f03", "f08", "f18", "fpp", "pf"]
+          }
+        ]
+      },
+      "children": []
+    }
+  },
+  "plugin": {
+    "modules": ["FortranFreeFormLanguage"],
+    "replaces": []
+  }
+}

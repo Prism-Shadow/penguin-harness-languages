@@ -1,0 +1,37 @@
+{
+  "hash": "a389b2499b444bcb6871c9a79b41d82281b1bd0ef600a72a0a5cb19625c89943",
+  "ifaces": {
+    "@penguinharness/language-wasm#WasmLanguage": {
+      "name": "WasmLanguage",
+      "methods": {},
+      "slots": {}
+    }
+  },
+  "types": {},
+  "modules": {
+    "WasmLanguage": {
+      "name": "WasmLanguage",
+      "kind": "component",
+      "requires": {},
+      "provides": {
+        "WasmLanguage": "@penguinharness/language-wasm#WasmLanguage"
+      },
+      "contributes": {
+        "LanguagesModule.grammars": [
+          {
+            "id": "language.wasm",
+            "language": "wasm",
+            "displayName": "WebAssembly",
+            "aliases": ["wat", "wast"],
+            "extensions": ["wat", "wast"]
+          }
+        ]
+      },
+      "children": []
+    }
+  },
+  "plugin": {
+    "modules": ["WasmLanguage"],
+    "replaces": []
+  }
+}

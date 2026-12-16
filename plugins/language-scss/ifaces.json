@@ -1,0 +1,36 @@
+{
+  "hash": "8895b19b5fe92dc0e5f5a4bd3eab2bfe65ac36d8afc647aa60fad8e65a0c38fd",
+  "ifaces": {
+    "@penguinharness/language-scss#ScssLanguage": {
+      "name": "ScssLanguage",
+      "methods": {},
+      "slots": {}
+    }
+  },
+  "types": {},
+  "modules": {
+    "ScssLanguage": {
+      "name": "ScssLanguage",
+      "kind": "component",
+      "requires": {},
+      "provides": {
+        "ScssLanguage": "@penguinharness/language-scss#ScssLanguage"
+      },
+      "contributes": {
+        "LanguagesModule.grammars": [
+          {
+            "id": "language.scss",
+            "language": "scss",
+            "displayName": "SCSS",
+            "extensions": ["scss"]
+          }
+        ]
+      },
+      "children": []
+    }
+  },
+  "plugin": {
+    "modules": ["ScssLanguage"],
+    "replaces": []
+  }
+}

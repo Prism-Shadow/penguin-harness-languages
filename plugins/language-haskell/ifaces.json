@@ -1,0 +1,37 @@
+{
+  "hash": "9f59cf644f21cd827042cee1eccaceb761a729c8d06e70becc4d45e80596347f",
+  "ifaces": {
+    "@penguinharness/language-haskell#HaskellLanguage": {
+      "name": "HaskellLanguage",
+      "methods": {},
+      "slots": {}
+    }
+  },
+  "types": {},
+  "modules": {
+    "HaskellLanguage": {
+      "name": "HaskellLanguage",
+      "kind": "component",
+      "requires": {},
+      "provides": {
+        "HaskellLanguage": "@penguinharness/language-haskell#HaskellLanguage"
+      },
+      "contributes": {
+        "LanguagesModule.grammars": [
+          {
+            "id": "language.haskell",
+            "language": "haskell",
+            "displayName": "Haskell",
+            "aliases": ["hs"],
+            "extensions": ["hs", "lhs", "hs-boot", "hsig"]
+          }
+        ]
+      },
+      "children": []
+    }
+  },
+  "plugin": {
+    "modules": ["HaskellLanguage"],
+    "replaces": []
+  }
+}

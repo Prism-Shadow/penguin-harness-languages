@@ -1,0 +1,36 @@
+{
+  "hash": "cb0680eda1f0b9364a4008a69b97c91b7f7967ff7d91b33f11062d66d3cd4953",
+  "ifaces": {
+    "@penguinharness/language-matlab#MatlabLanguage": {
+      "name": "MatlabLanguage",
+      "methods": {},
+      "slots": {}
+    }
+  },
+  "types": {},
+  "modules": {
+    "MatlabLanguage": {
+      "name": "MatlabLanguage",
+      "kind": "component",
+      "requires": {},
+      "provides": {
+        "MatlabLanguage": "@penguinharness/language-matlab#MatlabLanguage"
+      },
+      "contributes": {
+        "LanguagesModule.grammars": [
+          {
+            "id": "language.matlab",
+            "language": "matlab",
+            "displayName": "MATLAB",
+            "extensions": ["m"]
+          }
+        ]
+      },
+      "children": []
+    }
+  },
+  "plugin": {
+    "modules": ["MatlabLanguage"],
+    "replaces": []
+  }
+}

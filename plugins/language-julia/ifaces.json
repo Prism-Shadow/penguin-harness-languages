@@ -1,0 +1,37 @@
+{
+  "hash": "60e48433135159a9eee1ee2665b8f89208d101f370a5cb8e1199b97971812921",
+  "ifaces": {
+    "@penguinharness/language-julia#JuliaLanguage": {
+      "name": "JuliaLanguage",
+      "methods": {},
+      "slots": {}
+    }
+  },
+  "types": {},
+  "modules": {
+    "JuliaLanguage": {
+      "name": "JuliaLanguage",
+      "kind": "component",
+      "requires": {},
+      "provides": {
+        "JuliaLanguage": "@penguinharness/language-julia#JuliaLanguage"
+      },
+      "contributes": {
+        "LanguagesModule.grammars": [
+          {
+            "id": "language.julia",
+            "language": "julia",
+            "displayName": "Julia",
+            "aliases": ["jl"],
+            "extensions": ["jl"]
+          }
+        ]
+      },
+      "children": []
+    }
+  },
+  "plugin": {
+    "modules": ["JuliaLanguage"],
+    "replaces": []
+  }
+}

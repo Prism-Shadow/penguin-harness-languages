@@ -1,0 +1,37 @@
+{
+  "hash": "790364e02976a485b9220965c650d19212d82cb7f05d324902c1960362bb0e90",
+  "ifaces": {
+    "@penguinharness/language-fsharp#FSharpLanguage": {
+      "name": "FSharpLanguage",
+      "methods": {},
+      "slots": {}
+    }
+  },
+  "types": {},
+  "modules": {
+    "FSharpLanguage": {
+      "name": "FSharpLanguage",
+      "kind": "component",
+      "requires": {},
+      "provides": {
+        "FSharpLanguage": "@penguinharness/language-fsharp#FSharpLanguage"
+      },
+      "contributes": {
+        "LanguagesModule.grammars": [
+          {
+            "id": "language.fsharp",
+            "language": "fsharp",
+            "displayName": "F#",
+            "aliases": ["f#", "fs"],
+            "extensions": ["fs", "fsi", "fsx", "fsscript"]
+          }
+        ]
+      },
+      "children": []
+    }
+  },
+  "plugin": {
+    "modules": ["FSharpLanguage"],
+    "replaces": []
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "hash": "1c713a261aa104607867c16597b95f98658ac5e1881d30322f13afdf187f1335",
+  "ifaces": {
+    "@penguinharness/language-jinja#JinjaLanguage": {
+      "name": "JinjaLanguage",
+      "methods": {},
+      "slots": {}
+    }
+  },
+  "types": {},
+  "modules": {
+    "JinjaLanguage": {
+      "name": "JinjaLanguage",
+      "kind": "component",
+      "requires": {},
+      "provides": {
+        "JinjaLanguage": "@penguinharness/language-jinja#JinjaLanguage"
+      },
+      "contributes": {
+        "LanguagesModule.grammars": [
+          {
+            "id": "language.jinja",
+            "language": "jinja",
+            "displayName": "Jinja",
+            "aliases": ["jinja2", "j2"],
+            "extensions": ["jinja", "jinja2", "j2"]
+          }
+        ]
+      },
+      "children": []
+    }
+  },
+  "plugin": {
+    "modules": ["JinjaLanguage"],
+    "replaces": []
+  }
+}

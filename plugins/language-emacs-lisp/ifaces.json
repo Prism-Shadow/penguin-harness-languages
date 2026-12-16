@@ -1,0 +1,52 @@
+{
+  "hash": "a04e04a34ac840c6a2eb8a8af9557bcd12d1b14ce229d5f102b4163a8f476ece",
+  "ifaces": {
+    "@penguinharness/language-emacs-lisp#EmacsLispLanguage": {
+      "name": "EmacsLispLanguage",
+      "methods": {},
+      "slots": {}
+    }
+  },
+  "types": {},
+  "modules": {
+    "EmacsLispLanguage": {
+      "name": "EmacsLispLanguage",
+      "kind": "component",
+      "requires": {},
+      "provides": {
+        "EmacsLispLanguage": "@penguinharness/language-emacs-lisp#EmacsLispLanguage"
+      },
+      "contributes": {
+        "LanguagesModule.grammars": [
+          {
+            "id": "language.emacs-lisp",
+            "language": "emacs-lisp",
+            "displayName": "Emacs Lisp",
+            "aliases": ["elisp"],
+            "extensions": [
+              "el",
+              "elc",
+              "eld",
+              "spacemacs",
+              "_emacs",
+              "emacs",
+              "emacs.desktop",
+              "abbrev_defs",
+              "project.ede",
+              "cask",
+              "eask",
+              "easkfile",
+              "gnus",
+              "viper"
+            ]
+          }
+        ]
+      },
+      "children": []
+    }
+  },
+  "plugin": {
+    "modules": ["EmacsLispLanguage"],
+    "replaces": []
+  }
+}

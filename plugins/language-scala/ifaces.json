@@ -1,0 +1,36 @@
+{
+  "hash": "fd004d23deda79288e481ebbba55d75b74a1f4a124e06a975e3ddba39ffec725",
+  "ifaces": {
+    "@penguinharness/language-scala#ScalaLanguage": {
+      "name": "ScalaLanguage",
+      "methods": {},
+      "slots": {}
+    }
+  },
+  "types": {},
+  "modules": {
+    "ScalaLanguage": {
+      "name": "ScalaLanguage",
+      "kind": "component",
+      "requires": {},
+      "provides": {
+        "ScalaLanguage": "@penguinharness/language-scala#ScalaLanguage"
+      },
+      "contributes": {
+        "LanguagesModule.grammars": [
+          {
+            "id": "language.scala",
+            "language": "scala",
+            "displayName": "Scala",
+            "extensions": ["scala", "sc", "sbt"]
+          }
+        ]
+      },
+      "children": []
+    }
+  },
+  "plugin": {
+    "modules": ["ScalaLanguage"],
+    "replaces": []
+  }
+}

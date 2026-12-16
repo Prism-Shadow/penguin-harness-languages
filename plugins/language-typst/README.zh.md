@@ -2,9 +2,9 @@
 
 为 [PenguinHarness](https://github.com/Prism-Shadow/penguin-harness) 提供Typst语法高亮。
 
-| 代码块标注 | 文件扩展名 |
-| ---------- | ---------- |
-| `typst、typ` | `.typ` |
+| 代码块标注   | 文件扩展名 |
+| ------------ | ---------- |
+| `typst、typ` | `.typ`     |
 
 从 PenguinHarness 服务端的**插件**页安装，或在项目的 `.project_config.toml` 里列出：
 

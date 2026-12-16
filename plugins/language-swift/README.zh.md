@@ -4,7 +4,7 @@
 
 | 代码块标注 | 文件扩展名 |
 | ---------- | ---------- |
-| `swift` | `.swift` |
+| `swift`    | `.swift`   |
 
 从 PenguinHarness 服务端的**插件**页安装，或在项目的 `.project_config.toml` 里列出：
 

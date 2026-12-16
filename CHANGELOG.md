@@ -1,10 +1,42 @@
 # Changelog
 
 All notable changes to the packages in this repository are documented here.
-The five packages version together: one version, one release on GitHub, one
+The packages version together: one version, one release on GitHub, one
 entry here, with the changes per package under it.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+
+## [0.0.5] — 2026-12-16
+
+Batch 2 expansion: 30 additional language plugins ranked by GitHub Linguist popularity,
+bringing the repository to 35 language plugins.
+
+### Added (30 new language plugins)
+
+- `@penguinharness/language-nix`, `@penguinharness/language-scala`, `@penguinharness/language-make`,
+  `@penguinharness/language-groovy`, `@penguinharness/language-perl`, `@penguinharness/language-lua`,
+  `@penguinharness/language-hcl`, `@penguinharness/language-system-verilog`,
+  `@penguinharness/language-objective-c`, `@penguinharness/language-elixir`,
+  `@penguinharness/language-scss`, `@penguinharness/language-codeql`,
+  `@penguinharness/language-ocaml`, `@penguinharness/language-docker`,
+  `@penguinharness/language-haskell`, `@penguinharness/language-vue`,
+  `@penguinharness/language-erlang`, `@penguinharness/language-emacs-lisp`,
+  `@penguinharness/language-jinja`, `@penguinharness/language-julia`,
+  `@penguinharness/language-clojure`, `@penguinharness/language-r`,
+  `@penguinharness/language-coffee`, `@penguinharness/language-fsharp`,
+  `@penguinharness/language-verilog`, `@penguinharness/language-wasm`,
+  `@penguinharness/language-bicep`, `@penguinharness/language-latex`,
+  `@penguinharness/language-fortran-free-form`, `@penguinharness/language-matlab`.
+- Multi-grammar bundles (languages that embed secondary TextMate scopes, such as `vue`, `nix`,
+  `lua`, `scss`, `elixir`, `perl`, `erlang`, `jinja`, `julia`, `coffee`, `fsharp`, and `latex`)
+  export the full `@shikijs/langs` registration array so Shiki's JS regex engine resolves every
+  embedded scope.
+- Contribution tests now validate multi-grammar bundles, normalized file extensions, and safe SVG
+  icons across all packages.
+
+### Existing 5 packages (`csharp`, `dart`, `kotlin`, `swift`, `typst`)
+
+- Version bumped to `0.0.5` to version together with the repository release.
 
 ## [0.0.3] — 2026-11-06
 
@@ -105,6 +137,7 @@ card gains a Chinese description.
 
 - Version 0.0.4, rebuild with both `README.md` and `README.zh.md` in the tarball.
 
+[0.0.5]: https://github.com/Prism-Shadow/penguin-harness-languages/releases/tag/v0.0.5
 [0.0.4]: https://github.com/Prism-Shadow/penguin-harness-languages/releases/tag/v0.0.4
 [0.0.3]: https://github.com/Prism-Shadow/penguin-harness-languages/releases/tag/v0.0.3
 [0.0.2]: https://github.com/Prism-Shadow/penguin-harness-languages/releases/tag/v0.0.2

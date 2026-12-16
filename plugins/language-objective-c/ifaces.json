@@ -1,0 +1,37 @@
+{
+  "hash": "84f4133d3afa98a65e257c048e66955ca794208616dc4f429f1aeb812b4586ab",
+  "ifaces": {
+    "@penguinharness/language-objective-c#ObjectiveCLanguage": {
+      "name": "ObjectiveCLanguage",
+      "methods": {},
+      "slots": {}
+    }
+  },
+  "types": {},
+  "modules": {
+    "ObjectiveCLanguage": {
+      "name": "ObjectiveCLanguage",
+      "kind": "component",
+      "requires": {},
+      "provides": {
+        "ObjectiveCLanguage": "@penguinharness/language-objective-c#ObjectiveCLanguage"
+      },
+      "contributes": {
+        "LanguagesModule.grammars": [
+          {
+            "id": "language.objective-c",
+            "language": "objective-c",
+            "displayName": "Objective-C",
+            "aliases": ["objc"],
+            "extensions": ["m", "mm"]
+          }
+        ]
+      },
+      "children": []
+    }
+  },
+  "plugin": {
+    "modules": ["ObjectiveCLanguage"],
+    "replaces": []
+  }
+}

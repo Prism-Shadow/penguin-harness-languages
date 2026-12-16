@@ -1,0 +1,37 @@
+{
+  "hash": "735368e1e31ea25fd3f4685d631bf9d5f420a92f945df929982b76af8455b7df",
+  "ifaces": {
+    "@penguinharness/language-latex#LaTeXLanguage": {
+      "name": "LaTeXLanguage",
+      "methods": {},
+      "slots": {}
+    }
+  },
+  "types": {},
+  "modules": {
+    "LaTeXLanguage": {
+      "name": "LaTeXLanguage",
+      "kind": "component",
+      "requires": {},
+      "provides": {
+        "LaTeXLanguage": "@penguinharness/language-latex#LaTeXLanguage"
+      },
+      "contributes": {
+        "LanguagesModule.grammars": [
+          {
+            "id": "language.latex",
+            "language": "latex",
+            "displayName": "LaTeX",
+            "aliases": ["tex"],
+            "extensions": ["tex", "ltx", "sty", "cls", "dtx", "ins"]
+          }
+        ]
+      },
+      "children": []
+    }
+  },
+  "plugin": {
+    "modules": ["LaTeXLanguage"],
+    "replaces": []
+  }
+}

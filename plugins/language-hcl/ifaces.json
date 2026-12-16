@@ -1,0 +1,36 @@
+{
+  "hash": "ff3aeb4ffd356a3c06673bac063b45f7306fa45e765863b59ed0209d8c635894",
+  "ifaces": {
+    "@penguinharness/language-hcl#HclLanguage": {
+      "name": "HclLanguage",
+      "methods": {},
+      "slots": {}
+    }
+  },
+  "types": {},
+  "modules": {
+    "HclLanguage": {
+      "name": "HclLanguage",
+      "kind": "component",
+      "requires": {},
+      "provides": {
+        "HclLanguage": "@penguinharness/language-hcl#HclLanguage"
+      },
+      "contributes": {
+        "LanguagesModule.grammars": [
+          {
+            "id": "language.hcl",
+            "language": "hcl",
+            "displayName": "HashiCorp HCL",
+            "extensions": ["hcl"]
+          }
+        ]
+      },
+      "children": []
+    }
+  },
+  "plugin": {
+    "modules": ["HclLanguage"],
+    "replaces": []
+  }
+}

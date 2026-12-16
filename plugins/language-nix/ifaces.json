@@ -1,0 +1,36 @@
+{
+  "hash": "7398d276ccf24575c1458169e12fd433748b11ee0b5199d6d80cf9601449b274",
+  "ifaces": {
+    "@penguinharness/language-nix#NixLanguage": {
+      "name": "NixLanguage",
+      "methods": {},
+      "slots": {}
+    }
+  },
+  "types": {},
+  "modules": {
+    "NixLanguage": {
+      "name": "NixLanguage",
+      "kind": "component",
+      "requires": {},
+      "provides": {
+        "NixLanguage": "@penguinharness/language-nix#NixLanguage"
+      },
+      "contributes": {
+        "LanguagesModule.grammars": [
+          {
+            "id": "language.nix",
+            "language": "nix",
+            "displayName": "Nix",
+            "extensions": ["nix"]
+          }
+        ]
+      },
+      "children": []
+    }
+  },
+  "plugin": {
+    "modules": ["NixLanguage"],
+    "replaces": []
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "hash": "ec960d09dbb474bfc2e018ea390eccd745fcd097b2983e5774579430cadd3e36",
+  "ifaces": {
+    "@penguinharness/language-ocaml#OCamlLanguage": {
+      "name": "OCamlLanguage",
+      "methods": {},
+      "slots": {}
+    }
+  },
+  "types": {},
+  "modules": {
+    "OCamlLanguage": {
+      "name": "OCamlLanguage",
+      "kind": "component",
+      "requires": {},
+      "provides": {
+        "OCamlLanguage": "@penguinharness/language-ocaml#OCamlLanguage"
+      },
+      "contributes": {
+        "LanguagesModule.grammars": [
+          {
+            "id": "language.ocaml",
+            "language": "ocaml",
+            "displayName": "OCaml",
+            "extensions": ["ml", "mli"]
+          }
+        ]
+      },
+      "children": []
+    }
+  },
+  "plugin": {
+    "modules": ["OCamlLanguage"],
+    "replaces": []
+  }
+}

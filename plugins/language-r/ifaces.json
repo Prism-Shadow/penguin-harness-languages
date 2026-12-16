@@ -1,0 +1,36 @@
+{
+  "hash": "f228265c707993da516dfafab75d3a3df6f17f20202905b489b6b9c00b4072bd",
+  "ifaces": {
+    "@penguinharness/language-r#RLanguage": {
+      "name": "RLanguage",
+      "methods": {},
+      "slots": {}
+    }
+  },
+  "types": {},
+  "modules": {
+    "RLanguage": {
+      "name": "RLanguage",
+      "kind": "component",
+      "requires": {},
+      "provides": {
+        "RLanguage": "@penguinharness/language-r#RLanguage"
+      },
+      "contributes": {
+        "LanguagesModule.grammars": [
+          {
+            "id": "language.r",
+            "language": "r",
+            "displayName": "R",
+            "extensions": ["r", "rmd", "rprofile"]
+          }
+        ]
+      },
+      "children": []
+    }
+  },
+  "plugin": {
+    "modules": ["RLanguage"],
+    "replaces": []
+  }
+}

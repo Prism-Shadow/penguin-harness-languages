@@ -1,0 +1,37 @@
+{
+  "hash": "cde7d59eb55920a04fe988798257847c0e82220cf74d4c9eca004c99bc9cf2c9",
+  "ifaces": {
+    "@penguinharness/language-clojure#ClojureLanguage": {
+      "name": "ClojureLanguage",
+      "methods": {},
+      "slots": {}
+    }
+  },
+  "types": {},
+  "modules": {
+    "ClojureLanguage": {
+      "name": "ClojureLanguage",
+      "kind": "component",
+      "requires": {},
+      "provides": {
+        "ClojureLanguage": "@penguinharness/language-clojure#ClojureLanguage"
+      },
+      "contributes": {
+        "LanguagesModule.grammars": [
+          {
+            "id": "language.clojure",
+            "language": "clojure",
+            "displayName": "Clojure",
+            "aliases": ["clj"],
+            "extensions": ["clj", "cljs", "cljc", "edn"]
+          }
+        ]
+      },
+      "children": []
+    }
+  },
+  "plugin": {
+    "modules": ["ClojureLanguage"],
+    "replaces": []
+  }
+}

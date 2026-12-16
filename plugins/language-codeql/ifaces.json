@@ -1,0 +1,37 @@
+{
+  "hash": "b866d126b4dd3dd396b8387a2e6d8ab3d1068dd9e542eb0b47eba18c621f7898",
+  "ifaces": {
+    "@penguinharness/language-codeql#CodeQLLanguage": {
+      "name": "CodeQLLanguage",
+      "methods": {},
+      "slots": {}
+    }
+  },
+  "types": {},
+  "modules": {
+    "CodeQLLanguage": {
+      "name": "CodeQLLanguage",
+      "kind": "component",
+      "requires": {},
+      "provides": {
+        "CodeQLLanguage": "@penguinharness/language-codeql#CodeQLLanguage"
+      },
+      "contributes": {
+        "LanguagesModule.grammars": [
+          {
+            "id": "language.codeql",
+            "language": "codeql",
+            "displayName": "CodeQL",
+            "aliases": ["ql"],
+            "extensions": ["ql", "qll"]
+          }
+        ]
+      },
+      "children": []
+    }
+  },
+  "plugin": {
+    "modules": ["CodeQLLanguage"],
+    "replaces": []
+  }
+}
